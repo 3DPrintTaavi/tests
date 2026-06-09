@@ -1,0 +1,228 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; min-height: 14.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    font.f1 {font: 12.0px Helvetica}
+  </style>
+</head>
+<body>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;!DOCTYPE html&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;html lang="nl"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;head&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;meta charset="UTF-8"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;title&gt;3D Print Aanvraag&lt;/title&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;style&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>body { font-family: system-ui, -apple-system, sans-serif; background: #f5f5f3; color: #1a1a1a; line-height: 1.6; padding: 1.5rem 1rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.page { max-width: 640px; margin: 0 auto; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>header { margin-bottom: 2rem; text-align: center; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>header h1 { font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 0.4rem; color: #111827; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>header p { font-size: 0.9rem; color: #6b7280; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.card { background: #fff; border-radius: 12px; border: 1px solid #e5e7eb; padding: 1.5rem; margin-bottom: 1.25rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.card h2 { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #2563eb; margin-bottom: 1.25rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.field { margin-bottom: 1.25rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.field:last-child { margin-bottom: 0; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>label.field-label { display: block; font-size: 0.875rem; font-weight: 500; margin-bottom: 0.4rem; color: #374151; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.hint { font-size: 0.8rem; color: #6b7280; margin-bottom: 0.5rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.mat-desc { font-size: 0.8rem; color: #4b5563; font-style: italic; margin-bottom: 0.75rem; margin-top: -0.25rem; display: block; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.info-box { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; padding: 0.75rem; border-radius: 8px; font-size: 0.85rem; margin-top: 0.5rem; }</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>input[type=text], input[type=email], input[type=number], textarea {</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>width: 100%; padding: 0.75rem; font-size: 1rem;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>border: 1px solid #d1d5db; border-radius: 8px; background: #fafafa;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>outline: none; font-family: inherit; color: #1a1a1a;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>-webkit-appearance: none;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>}</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>input:focus, textarea:focus { border-color: #2563eb; background: #fff; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>textarea { resize: vertical; min-height: 90px; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>input[type=number] { width: 100px; }</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.options { display: flex; flex-direction: column; gap: 0.6rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.option { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; padding: 0.75rem; border: 1px solid #e5e7eb; border-radius: 8px; background: #fafafa; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.option input[type=radio] { width: 22px; height: 22px; accent-color: #2563eb; flex-shrink: 0; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.option span { font-size: 1rem; font-weight: 500; color: #1f2937; }</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.mat-section { margin-top: 1rem; padding: 1rem; border: 1px solid #e5e7eb; border-radius: 8px; background: #f9fafb; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.mat-title { font-size: 0.9rem; font-weight: 600; color: #111827; margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.05em; }</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.color-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 0.6rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.color-option { display: flex; align-items: center; gap: 0.6rem; cursor: pointer; padding: 0.75rem 0.5rem; border-radius: 8px; border: 1px solid #e5e7eb; background: #fff; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.color-option input { width: 20px; height: 20px; accent-color: #2563eb; flex-shrink: 0; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.color-option span { font-size: 0.95rem; color: #374151; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.15); }</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.submit-btn {</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>width: 100%; padding: 1rem; background: #2563eb; color: #fff;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>border: none; border-radius: 10px; font-size: 1.05rem; font-weight: 600;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>cursor: pointer; margin-top: 0.5rem;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>-webkit-appearance: none;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>}</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.submit-btn:hover { background: #1d4ed8; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.required { color: #dc2626; }</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.summary { display: none; background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; padding: 1.5rem; border-radius: 12px; margin-top: 1rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>.summary h2 { font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem; }</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;/style&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;/head&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;body&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;div class="page"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>&lt;header&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;h1&gt;3D Print Aanvraag&lt;/h1&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;p&gt;Vul je wensen in. Na het versturen ontvang je een mail om je bestand aan te leveren.&lt;/p&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>&lt;form id="printForm" action="https://formspree.io/f/mbdegeja" method="POST" onsubmit="return validateForm(event)"&gt;</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Jouw gegevens&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label" for="naam"&gt;Naam &lt;span class="required"&gt;*&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;input type="text" name="Naam" id="naam" placeholder="Voor- en achternaam" required&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label" for="email"&gt;E-mailadres &lt;span class="required"&gt;*&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;input type="email" name="Email" id="email" placeholder="jouw@email.nl" required&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Bestand type&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label"&gt;Welk bestandstype heb je? &lt;span class="required"&gt;*&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="options"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Bestandstype" value="STL" required&gt;&lt;span&gt;STL bestand&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Bestandstype" value="3MF"&gt;&lt;span&gt;3MF bestand&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Bestandstype" value="Anders / Weet ik niet"&gt;&lt;span&gt;Anders / Weet ik niet&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="info-box"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>ℹ️ &lt;strong&gt;Let op:&lt;/strong&gt; Je kunt hier geen bestand uploaden. Nadat je dit formulier hebt verstuurd, stuur ik je handmatig een e-mail terug met de vraag om het bestand (STL/3MF) naar mij op te sturen.</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Bestelling details&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label" for="aantal"&gt;Aantal stuks &lt;span class="required"&gt;*&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;input type="number" name="Aantal" id="aantal" min="1" value="1" required&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label"&gt;Is het ontwerp al print-klaar? &lt;span class="required"&gt;*&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="options"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Printklaar" value="Ja, print-klaar" required&gt;&lt;span&gt;Ja, het is print-klaar&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Printklaar" value="Weet ik niet zeker"&gt;&lt;span&gt;Weet ik niet zeker&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Printklaar" value="Nee, aanpassingen nodig"&gt;&lt;span&gt;Nee, heeft aanpassingen nodig&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Materiaal &amp;amp; kleur &lt;span class="required"&gt;*&lt;/span&gt;&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;p class="hint" style="margin-bottom:1rem;"&gt;Kies hieronder één materiaal en de gewenste kleur (alles staat direct open):&lt;/p&gt;</font></p>
+<p class="p2"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span></font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="mat-section"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="mat-title"&gt;Optie 1: PLA (Klik op een kleur)&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;span class="mat-desc"&gt;⚠️ Niet waterbestendig en niet goed bestand tegen warmte en uv-licht.&lt;/span&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="color-grid"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Geel" required&gt;&lt;div class="dot" style="background:#FFD700;"&gt;&lt;/div&gt;&lt;span&gt;Geel&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Brons"&gt;&lt;div class="dot" style="background:#CD7F32;"&gt;&lt;/div&gt;&lt;span&gt;Brons&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Roze"&gt;&lt;div class="dot" style="background:#FFB6C1;"&gt;&lt;/div&gt;&lt;span&gt;Roze&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Bruin"&gt;&lt;div class="dot" style="background:#8B4513;"&gt;&lt;/div&gt;&lt;span&gt;Bruin&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Zwart"&gt;&lt;div class="dot" style="background:#1a1a1a;"&gt;&lt;/div&gt;&lt;span&gt;Zwart&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Licht blauw"&gt;&lt;div class="dot" style="background:#ADD8E6;"&gt;&lt;/div&gt;&lt;span&gt;Licht blauw&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Grijs"&gt;&lt;div class="dot" style="background:#9E9E9E;"&gt;&lt;/div&gt;&lt;span&gt;Grijs&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Rood"&gt;&lt;div class="dot" style="background:#DC143C;"&gt;&lt;/div&gt;&lt;span&gt;Rood&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Wit"&gt;&lt;div class="dot" style="background:#ffffff;"&gt;&lt;/div&gt;&lt;span&gt;Wit&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Marmer wit"&gt;&lt;div class="dot" style="background:#F5F5DC; background: repeating-linear-gradient(45deg,#f0f0f0,#f0f0f0 3px,#e0e0e0 3px,#e0e0e0 6px);"&gt;&lt;/div&gt;&lt;span&gt;Marmer wit&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Donker groen"&gt;&lt;div class="dot" style="background:#1B5E20;"&gt;&lt;/div&gt;&lt;span&gt;D-groen&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Hout kleur"&gt;&lt;div class="dot" style="background:#DEB887;"&gt;&lt;/div&gt;&lt;span&gt;Hout&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Donker blauw"&gt;&lt;div class="dot" style="background:#0D1B6E;"&gt;&lt;/div&gt;&lt;span&gt;D-blauw&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Transparant blauw"&gt;&lt;div class="dot" style="background:rgba(100,180,255,0.5); border: 1px dashed #64b4ff;"&gt;&lt;/div&gt;&lt;span&gt;Trans. blauw&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PLA - Licht groen"&gt;&lt;div class="dot" style="background:#90EE90;"&gt;&lt;/div&gt;&lt;span&gt;Licht groen&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="mat-section" style="margin-top:1rem;"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="mat-title"&gt;Optie 2: PETG&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;span class="mat-desc"&gt;💧 Waterbestendig en goed bestand tegen redelijke warmte en uv-licht.&lt;/span&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="color-grid"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="PETG - Zwart"&gt;&lt;div class="dot" style="background:#1a1a1a;"&gt;&lt;/div&gt;&lt;span&gt;Zwart&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="mat-section" style="margin-top:1rem;"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="mat-title"&gt;Optie 3: TPU (Flexibel)&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;span class="mat-desc"&gt;Hier staat de beschrijving (zoals gewenst) nog prima zo.&lt;/span&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="color-grid"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="color-option"&gt;&lt;input type="radio" name="Materiaal_En_Kleur" value="TPU - Grijs"&gt;&lt;div class="dot" style="background:#9E9E9E;"&gt;&lt;/div&gt;&lt;span&gt;Grijs&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Kwaliteit &amp;amp; sterkte&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label"&gt;Hoe sterk moet het onderdeel zijn? &lt;span class="required"&gt;*&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="options"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Kwaliteit" value="Decoratief" required&gt;&lt;span&gt;Decoratief — showpiece / zichtmodel&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Kwaliteit" value="Normaal gebruik"&gt;&lt;span&gt;Normaal gebruik — functioneel&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Kwaliteit" value="Stevig / technisch"&gt;&lt;span&gt;Stevig / technisch — zwaar belast&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Deadline&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label"&gt;Wanneer heb je het nodig?&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;div class="options"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Deadline" value="Geen haast" onclick="document.getElementById('deadline-datum').style.display='none'"&gt;&lt;span&gt;Geen haast, wanneer het uitkomt&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Deadline" value="Binnen een week" onclick="document.getElementById('deadline-datum').style.display='none'"&gt;&lt;span&gt;Binnen een week&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Deadline" value="Zo snel mogelijk" onclick="document.getElementById('deadline-datum').style.display='none'"&gt;&lt;span&gt;Zo snel mogelijk&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">          </span>&lt;label class="option"&gt;&lt;input type="radio" name="Deadline" value="Specifieke datum" onclick="document.getElementById('deadline-datum').style.display='block'"&gt;&lt;span&gt;Specifieke datum:&lt;/span&gt;&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;input type="text" name="Specifieke_Datum" id="deadline-datum" placeholder="Vul de datum in (bijv. 20 juni)" style="margin-top:0.6rem; display:none;"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Aanvullende opmerkingen&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;div class="field"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;label class="field-label" for="opmerkingen"&gt;Overige wensen of informatie&lt;/label&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">        </span>&lt;textarea name="Opmerkingen" id="opmerkingen" placeholder="Laat hier weten wat ik verder moet weten…"&gt;&lt;/textarea&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;button type="submit" class="submit-btn" id="send-btn"&gt;Aanvraag versturen&lt;/button&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>&lt;/form&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>&lt;div class="summary" id="summary"&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;h2&gt;✓ Aanvraag succesvol verstuurd!&lt;/h2&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>&lt;p style="font-size:0.95rem;color:#374151;margin-top:0.5rem;line-height:1.5;"&gt;Bedankt voor je formulier! Jouw aanvraag is verzonden via Formspree. Ik stuur je zo snel mogelijk een mailtje terug op het opgegeven e-mailadres met de vraag om het STL/3MF bestand naar mij door te sturen.&lt;/p&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;/div&gt;</font></p>
+<p class="p3"><br></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;script&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">function validateForm(event) {</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>setTimeout(() =&gt; {</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>document.getElementById('printForm').style.display = 'none';</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">    </span>document.getElementById('summary').style.display = 'block';</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>}, 50);</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1"><span class="Apple-converted-space">  </span>return true;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">}</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;/script&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;/body&gt;</font></p>
+<p class="p1"><font face="Helvetica" size="3" class="f1">&lt;/html&gt;</font></p>
+</body>
+</html>
